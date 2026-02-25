@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanted Poster</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <form action="">
+       <p>Enter Villain Information:</p>
+       <label for="name-input">Name:</label>
+       <input type="text" id="name-input" placeholder="Enter villain's name">
+       <label for="last-seen-input">Last Seen:</label>
+       <input type="text" id="last-seen-input" placeholder="Enter last seen location">
+       <label for="reward-amount">Reward Amount:</label>
+       <input type="number" id="reward-amount" name="reward-amount" required>
+       <label for="image-url-input">Image URL:</label>
+       <input type="text" id="image-url-input" placeholder="Enter image URL">
+       <button type="button" value="Submit()" onclick="Submit()">Submit</button>
+    </form>
+
+    <div class="hidden">
+        <h1>WANTED</h1>
+        <h2>Dead or Alive</h2>
+        <img src="" alt="">
+        <h2 id="villains-name"></h2>
+        <p>Last Seen: <span id="last-seen"></span></p>
+        <p>Reward: <span id="reward-amount"></span></p>
+        <p><img src="" alt="" id="image-url"></p>
+    </div>
+
+    
+    <script src="code.js"></script>
+</body>
+</html>
